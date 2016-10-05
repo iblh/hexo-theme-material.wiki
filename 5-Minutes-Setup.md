@@ -18,6 +18,8 @@ $ git clone https://github.com/viosey/hexo-theme-material.git
 
 克隆完成后，打开 **站点配置文件**，找到 `theme` 字段，并将其值更改为 `material`。
 
+然后找到主题文件夹下面的 `_config.yml.example` 文件，删除 `.example` 后缀。
+
 运行 `hexo s --debug`，并访问 `http://localhost:4000`，确保站点正确运行。
 
 ## 主题设定
