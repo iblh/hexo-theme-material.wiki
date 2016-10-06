@@ -80,6 +80,7 @@ root: /hexo
 
 ### Leancloud
 
+[Wiki - 设置 Leancloud 浏览次数统计](https://github.com/viosey/hexo-theme-material/wiki/%E8%AE%BE%E7%BD%AE-Leancloud-%E6%B5%8F%E8%A7%88%E6%AC%A1%E6%95%B0%E7%BB%9F%E8%AE%A1)
 
 ### 不蒜子
 
