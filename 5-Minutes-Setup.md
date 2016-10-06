@@ -16,9 +16,10 @@ $ git clone https://github.com/viosey/hexo-theme-material.git
 
 ### Enable the Material theme
 
-When the clone is complete, open **Site Profile**, find the `theme` field, and change its value to `material`.
+After the cloning is complete, modify the theme folder name, change it to 'material', 
+Then open the **Site Profile**, find the `theme` field, and change its value to `material`.
 
-Then find the `_config.yml.example` file under the theme folder and remove the `.example` suffix.
+Find the `_config.yml.example` file under the theme folder and remove the `.example` suffix.
 
 Run `hexo s --debug` and go to `http://localhost: 4000` to make sure the site is running properly.
 
