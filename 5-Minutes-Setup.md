@@ -19,6 +19,7 @@ $ git clone https://github.com/viosey/hexo-theme-material.git
 After the cloning is complete, modify the theme folder name, change it to 'material'.
 
 Then open the **Site Profile**, find the `theme` field, and change its value to `material`.
+>Folder names can be freely modified, just make sure the `theme` field corresponds to it.
 
 Find the `_config.yml.example` file under the theme folder and remove the `.example` suffix.
 
