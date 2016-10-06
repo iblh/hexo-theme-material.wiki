@@ -4,7 +4,7 @@
 
 ## English Document
 
-- [5 Minutes Setup](https://github.com/iissnan/hexo-theme-next/wiki/5-Minutes-Setup)
+- [5 Minutes Setup](https://github.com/viosey/hexo-theme-material/wiki/5-Minutes-Setup)
 
 ## 其他 Others
 
