@@ -39,7 +39,7 @@ Available languages are:
 >
 >```Yml
 Language: en-US
-`` `
+```
 
 
 ### URL
@@ -51,7 +51,7 @@ Edit **site configuration file**, `url` fill in the main domain name, `root` fil
 >```Yml
 url: http://example.com
 root: / hexo
-`` `
+```
 
 If your site is not running in a subdirectory, `root` is filled `/`.
 
