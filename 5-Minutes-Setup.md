@@ -1,4 +1,4 @@
-In Hexo, there are usually have two configuration files, one is in the site root directory `_config.yml`; the other is in the theme directory `_config.yml`. For convenience of description, in the following description, the former is referred to as a **Site Profile**, an latter is called a **Theme Profile**.
+In Hexo, there are usually have two configuration files, one is in the site root directory `_config.yml`; the other is in the theme directory `_config.yml`. For convenience of description, in the following instructions, the former is referred to as a **Site Profile**, an latter is called a **Theme Profile**.
 
 ## Install
 
