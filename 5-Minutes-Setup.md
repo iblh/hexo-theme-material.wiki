@@ -1,4 +1,4 @@
-In Hexo, there are usually have two configuration files, one is in the site root directory `_config.yml`; the other is in the theme directory `_config.yml`. For convenience of description, in the following description, the former is referred to as a **site profile**, an latter is called a **theme profile**.
+In Hexo, there are usually have two configuration files, one is in the site root directory `_config.yml`; the other is in the theme directory `_config.yml`. For convenience of description, in the following description, the former is referred to as a **Site Profile**, an latter is called a **Theme Profile**.
 
 ## Install
 
@@ -26,7 +26,7 @@ Run `hexo s --debug` and go to `http://localhost: 4000` to make sure the site is
 
 ### Language
 
-Edit the **site configuration file** and set `language` to the language you want. 
+Edit the **Site Profile** and set `language` to the language you want. 
 Available languages are:
 
 - English (en)
@@ -46,7 +46,7 @@ Language: en-US
 
 Edit **site configuration file**, `url` fill in the main domain name, `root` fill in the subdirectory / root domain name
 
->For example: The domain name of the site is `http: // example.com / hexo`:
+>For example: The domain name of the site is `http://example.com/hexo`:
 >
 >```Yml
 url: http://example.com
@@ -64,14 +64,14 @@ Edit **Site Profile**, set `author` to your nickname.
 
 ### Site Description Settings
 
-Edit the **site profile** and set the 'description` field to your site description. The site description can be a signature you like :)
+Edit the **Site Profile** and set the 'description` field to your site description. The site description can be a signature you like :)
 
 
 ## Third Party Services
 
 ### Duoshuo
 
-To use [Duoshuo comments](https://duoshuo.com/), simply fill in the comment: use: `field in the **theme profile** and set the value to `"duoshuo"`.
+To use [Duoshuo comments](https://duoshuo.com/), simply fill in the comment: use: `field in the **Theme Profile** and set the value to `"duoshuo"`.
 And then in the `comment: shortname:` fill in your multi-shortname Note that here is the `shortname` is not your Duoshuo  login id, it is your Duoshuo second-level domain removed `.duoshuo.com` part
 
 >For example: Duoshuo second-domain `example.duoshuo.com`
@@ -86,7 +86,7 @@ And then in the `comment: shortname:` fill in your multi-shortname Note that her
 
 ### Busuanzi
 
-To use the [Busuanzi](http://busuanzi.ibruce.info/) View statistics, simply set the value of `busuanzi: enable:` to `true` in the **theme profile**.
+To use the [Busuanzi](http://busuanzi.ibruce.info/) View statistics, simply set the value of `busuanzi: enable:` to `true` in the **Theme Profile**.
 
 Among configuration:
 - `all_site_uv` use for count the number of unique visitors to your site, click on the `3 dots button' in the' blog_info` section (on the top right side of the homepage) to see the statistics in the drop down menu.
