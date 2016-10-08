@@ -18,8 +18,8 @@ And then in the `comment: shortname:` fill in your multi-shortname Note that her
 To use the [Busuanzi](http://busuanzi.ibruce.info/) View statistics, simply set the value of `busuanzi: enable:` to `true` in the **Theme Profile**.
 
 Among configuration:
-- `all_site_uv` use for count the number of unique visitors to your site, click on the `3 dots button' in the' blog_info` section (on the top right side of the homepage) to see the statistics in the drop down menu.
+- `all_site_uv` use for count the number of unique visitors to your site, it will display at the `Menu button` drop-down menu in the' blog_info` module.
 
-- `post_pv` use for count the number of page views per article, in the article page click on the `share button` in the drop-down menu to see.
+- `post_pv` use for count the number of page views per article, in the article the `share button` drop-down menu to see it.
 
 - `busuanzi_pure_mini_js` Call the Busuanzi statistics js file, you can put the file into your CDN and then modify the value.
