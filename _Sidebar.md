@@ -10,6 +10,7 @@
 
 - [5 Minutes Setup](https://github.com/viosey/hexo-theme-material/wiki/5-Minutes-Setup)
 - [Layout Intro](https://github.com/viosey/hexo-theme-material/wiki/Layout-Intro)
+- [Instruction of Theme Profile](https://github.com/viosey/hexo-theme-material/wiki/Instruction-of-Theme-Profile)
 - [Third Party Services](https://github.com/viosey/hexo-theme-material/wiki/Third-Party-Services)
 
 
