@@ -1,6 +1,6 @@
 ## 中文文档
 
-- [5 分钟设置](https://github.com/viosey/hexo-theme-material/wiki/5-%E5%88%86%E9%92%9F%E8%AE%BE%E7%BD%AE)
+- [5 分钟安装](https://github.com/viosey/hexo-theme-material/wiki/5-%E5%88%86%E9%92%9F%E8%AE%BE%E7%BD%AE)
 - [布局介绍](https://github.com/viosey/hexo-theme-material/wiki/%E5%B8%83%E5%B1%80%E4%BB%8B%E7%BB%8D)
 - [主题配置文件 使用介绍](https://github.com/viosey/hexo-theme-material/wiki/%E4%B8%BB%E9%A2%98%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6-%E4%BD%BF%E7%94%A8%E4%BB%8B%E7%BB%8D)
 - [开始创作](https://github.com/viosey/hexo-theme-material/wiki/%E5%BC%80%E5%A7%8B%E5%88%9B%E4%BD%9C)
