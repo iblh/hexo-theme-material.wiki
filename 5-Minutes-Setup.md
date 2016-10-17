@@ -21,8 +21,6 @@ After the cloning is complete, modify the theme folder name, change it to 'mater
 Then open the **Site Profile**, find the `theme` field, and change its value to `material`.
 >Folder names can be freely modified, just make sure the `theme` field corresponds to it.
 
-Find the `_config.example_config.yml` file under the theme folder and remove the `.example`, same as rename it to `_config.yml`.
-
 Run `hexo s --debug` and go to `http://localhost: 4000` to make sure the site is running properly.
 
 ## Theme settings
