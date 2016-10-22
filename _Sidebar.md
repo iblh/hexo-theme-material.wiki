@@ -5,6 +5,7 @@
 - [主题配置文件 使用介绍](https://github.com/viosey/hexo-theme-material/wiki/%E4%B8%BB%E9%A2%98%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6-%E4%BD%BF%E7%94%A8%E4%BB%8B%E7%BB%8D)
 - [开始创作](https://github.com/viosey/hexo-theme-material/wiki/%E5%BC%80%E5%A7%8B%E5%88%9B%E4%BD%9C)
 - [创建「关于我」页面](https://github.com/viosey/hexo-theme-material/wiki/%E5%88%9B%E5%BB%BA%E3%80%8C%E5%85%B3%E4%BA%8E%E6%88%91%E3%80%8D%E9%A1%B5%E9%9D%A2)
+- [创建「友情链接」页面](https://github.com/viosey/hexo-theme-material/wiki/%E5%88%9B%E5%BB%BA%E3%80%8C%E5%8F%8B%E6%83%85%E9%93%BE%E6%8E%A5%E3%80%8D%E9%A1%B5%E9%9D%A2)
 - [插入自定义代码](https://github.com/viosey/hexo-theme-material/wiki/%E6%8F%92%E5%85%A5%E8%87%AA%E5%AE%9A%E4%B9%89%E4%BB%A3%E7%A0%81)
 - [第三方服务](https://github.com/viosey/hexo-theme-material/wiki/%E7%AC%AC%E4%B8%89%E6%96%B9%E6%9C%8D%E5%8A%A1)
 
