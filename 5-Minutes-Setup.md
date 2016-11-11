@@ -1,3 +1,9 @@
+Read the Docs & Introduction at [Material Theme](https://material.vss.im)
+
+阅读文档和介绍在 [Material Theme](https://material.vss.im)
+
+---
+
 In Hexo, there are usually have two configuration files, one is in the site root directory `_config.yml`; the other is in the theme directory `_config.yml`. For convenience of description, in the following instructions, the former is referred to as a **Site Profile**, an latter is called a **Theme Profile**.
 
 ## Install
