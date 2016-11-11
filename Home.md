@@ -1,1 +1,3 @@
-Welcome to the hexo-theme-material wiki!
+Read the Docs & Introduction at [Material Theme](https://material.vss.im)
+
+阅读文档和介绍在 [Material Theme](https://material.vss.im)
