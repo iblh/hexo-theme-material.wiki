@@ -13,7 +13,7 @@
 
 ## More:
 ### 介绍及文档：
-[**Material Theme**](https://material.vss.im/)
+[**Material Theme**](https://material.viosey.com/)
 
 ### Github: 
 [**hexo-theme-material**](https://github.com/viosey/hexo-theme-material)
