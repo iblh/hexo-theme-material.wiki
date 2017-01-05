@@ -38,4 +38,4 @@ npm install hexo-material
 ## 渲染：
 ![](https://qiniu.viosey.com/img/Material-Phone-Render.png)
 
-![](https://qiniu.viosey.com/img/Materia-themel-overview-tiny.png)
+![](https://qiniu.viosey.com/img/Materia-overview-tiny.png)
