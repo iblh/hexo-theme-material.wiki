@@ -1,4 +1,4 @@
-## Title (Header)
+## 1. Title (Header)
 
 **（1）type**
 
@@ -29,7 +29,7 @@
 ---
 Title 可参考 #119 `refactor(sns): simplify conditional display`
 
-## Body
+## 2. Body
 
 Body 部分是对本次 commit 的详细描述，可以分成多行。下面是一个范例。
 
@@ -47,7 +47,7 @@ about 72 characters or so.
 
 （2）应该说明代码变动的动机，以及与以前行为的对比。
 
-## Footer
+## 3. Footer
 
 Footer 部分只用于两种情况。
 
@@ -83,7 +83,7 @@ Footer 部分只用于两种情况。
 
     Closes #123, #245, #992
 
-## Revert
+## 4. Revert
 
 还有一种特殊情况，如果当前 commit 用于撤销以前的 commit，则必须以 `revert:` 开头，后面跟着被撤销 Commit 的 Header。
 
