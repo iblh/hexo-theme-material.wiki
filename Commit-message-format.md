@@ -4,13 +4,13 @@
 
 `type` 用于说明 commit 的类别，只允许使用下面 7 个标识。
 
->- feat：New feature 新功能
-- fix：Fix bug 修补 bug
-- docs：Documentation 文档
-- style： Formatting 格式化（不影响代码运行的变动）
-- refactor：Refactor 重构（即不是新增功能，也不是修改 bug 的代码变动）
-- test：Test 增加测试
-- chore：构建过程或辅助工具的变动
+>- feat: New feature 新功能
+- fix: Fix bug 修补 bug
+- docs: Documentation 文档
+- style: Formatting 格式化（不影响代码运行的变动）
+- refactor: Refactor 重构（即不是新增功能，也不是修改 bug 的代码变动）
+- test: Test 增加测试
+- chore: 构建过程或辅助工具的变动
 
 **（2）scope**
 
