@@ -1,4 +1,4 @@
-- [Commit message format](https://github.com/viosey/hexo-theme-material/wiki/Commit-message)
+- [Commit message format](https://github.com/viosey/hexo-theme-material/wiki/Commit-message-format)
 
 ---
 
