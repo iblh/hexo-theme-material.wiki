@@ -9,6 +9,8 @@ This is the Contributing Rules which incude:
 - [CSS JS minify](https://github.com/viosey/hexo-theme-material/wiki/CSS-JS-minify)
 - [Branch Name Format](https://github.com/viosey/hexo-theme-material/wiki/Branch-Name-Format)
 
+---
+
 阅读文档和介绍在 [Material Theme](https://material.viosey.com)
 
 这是参与贡献的规则 Wiki，包括：
