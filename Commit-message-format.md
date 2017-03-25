@@ -4,7 +4,7 @@
 
 `type` 用于说明 commit 的类别，只允许使用下面 7 个标识。
 
->- feat: New feature 新功能
+- feat: New feature 新功能
 - fix: Fix bug 修补 bug
 - docs: Documentation 文档
 - style: Format 格式（不影响代码运行的变动）
