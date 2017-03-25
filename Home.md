@@ -8,6 +8,7 @@ This is the Contributing Rules which incude:
 - [Change log format](https://github.com/viosey/hexo-theme-material/wiki/Change-log-format)
 - [CSS JS minify](https://github.com/viosey/hexo-theme-material/wiki/CSS-JS-minify)
 - [Branch Name Format](https://github.com/viosey/hexo-theme-material/wiki/Branch-Name-Format)
+- [Todo List](https://github.com/viosey/hexo-theme-material/wiki/Todo)
 
 ---
 
@@ -19,3 +20,4 @@ This is the Contributing Rules which incude:
 - [更新日志格式](https://github.com/viosey/hexo-theme-material/wiki/Change-log-format)
 - [如何压缩 CSS JS](https://github.com/viosey/hexo-theme-material/wiki/CSS-JS-minify)
 - [Branch 命名规范](https://github.com/viosey/hexo-theme-material/wiki/Branch-Name-Format)
+- [Todo List](https://github.com/viosey/hexo-theme-material/wiki/Todo)
