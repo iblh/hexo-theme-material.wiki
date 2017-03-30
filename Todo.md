@@ -12,6 +12,8 @@
 - [ ] Google Search Console & Webmaster Tool check using meta tag
 - [ ] Add more comment system support
 - [ ] New highlight code support
+- [ ] Pangu.js Import
+- [ ] Mathjax Local
 
 ---
 
