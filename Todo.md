@@ -1,6 +1,7 @@
-- [ ] Sass support
+- [x] Sass support
+> We won't support Sass.
 - [ ] Add missed things back to Isolation UX
-- [ ] MaterialCDN Support
+- [x] MaterialCDN Support
 - [ ] Prefetch optimization
 - [ ] ServiceWorker optimization
 - [ ] lazyload for post thumnail
