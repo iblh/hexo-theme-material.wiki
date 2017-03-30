@@ -7,3 +7,8 @@
 - [ ] Prism Plugin fix
 - [ ] Disqus Proxy mode
 - [ ] Links HTTPS mark
+- [ ] copyright since function
+
+---
+
+- [ ] Using MDUI rebuild the theme
