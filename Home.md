@@ -1,6 +1,6 @@
 https://material.viosey.com
 
-Read the Docs & Introduction at [Material Theme](https://material.viosey.com)
+Read the Docs & Introduction at [Material Theme](https://material.viosey.com/en/)
 
 This is the Contributing Rules which incude:
 
