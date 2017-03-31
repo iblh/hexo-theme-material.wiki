@@ -1,5 +1,5 @@
 - [x] Sass support
-> We won't support Sass.
+> We won't support Sass when using MDL.
 - [ ] Add missed things back to Isolation UX
 - [x] MaterialCDN Support
 - [ ] Prefetch optimization
@@ -7,12 +7,14 @@
 - [ ] lazyload for post thumnail
 - [ ] Prism Plugin fix
 - [ ] Disqus Proxy mode
+- [ ] Lazyload support for Disqus using [disqusLoader.js](https://github.com/osvaldasvalutis/disqusLoader.js)
 - [ ] Links HTTPS mark
-- [ ] copyright since function
-- [ ] Google Search Console & Webmaster Tool check using meta tag
+- [ ] copyright 'since' function
+- [ ] Google Search Console & Webmaster Tool check using `<meta>` tag
 - [ ] Add more comment system support
 - [ ] New highlight code support
-- [ ] Pangu.js Import
+- [x] Pangu.js Import
+> I'm now suggest to use [hexo-filter-auto-spacing](https://github.com/hexojs/hexo-filter-auto-spacing) plugin
 - [ ] Mathjax Local
 
 ---
