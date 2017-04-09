@@ -1,6 +1,5 @@
 - [x] Sass support
 > We won't support Sass when using MDL.
-- [ ] Add missed things back to Isolation UX
 - [x] MaterialCDN Support
 - [x] Prefetch optimization
 - [ ] ServiceWorker optimization
@@ -16,6 +15,16 @@
 - [x] Pangu.js Import
 > I'm now suggest to use [hexo-filter-auto-spacing](https://github.com/hexojs/hexo-filter-auto-spacing) plugin
 - [x] Mathjax Local
+
+---
+
+**Add missed things back to Isolation UX**
+
+- [ ] Sidebar from paradox to isolation
+- [ ] qrcode button
+- [ ] share menu
+- [ ] footer sns
+- [ ] lazyload thumbnail for isolation
 
 ---
 
