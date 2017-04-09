@@ -2,9 +2,9 @@
 > We won't support Sass when using MDL.
 - [ ] Add missed things back to Isolation UX
 - [x] MaterialCDN Support
-- [ ] Prefetch optimization
+- [x] Prefetch optimization
 - [ ] ServiceWorker optimization
-- [ ] lazyload for post thumnail
+- [x] lazyload for post thumnail
 - [ ] Prism Plugin fix
 - [ ] Disqus Proxy mode
 - [ ] Lazyload support for Disqus using [disqusLoader.js](https://github.com/osvaldasvalutis/disqusLoader.js)
@@ -15,7 +15,7 @@
 - [ ] New highlight code support
 - [x] Pangu.js Import
 > I'm now suggest to use [hexo-filter-auto-spacing](https://github.com/hexojs/hexo-filter-auto-spacing) plugin
-- [ ] Mathjax Local
+- [x] Mathjax Local
 
 ---
 
