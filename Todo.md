@@ -4,11 +4,11 @@
 - [x] Prefetch optimization
 - [ ] ServiceWorker optimization
 - [x] lazyload for post thumnail
-- [ ] Prism Plugin fix
+- [x] Prism Plugin fix
 - [ ] Disqus Proxy mode
 - [ ] Lazyload support for Disqus using [disqusLoader.js](https://github.com/osvaldasvalutis/disqusLoader.js)
 - [ ] Links HTTPS mark
-- [ ] copyright 'since' function
+- [x] copyright 'since' function
 - [ ] Google Search Console & Webmaster Tool check using `<meta>` tag
 - [ ] Add more comment system support
 - [ ] New highlight code support
@@ -20,7 +20,7 @@
 
 **Add missed things back to Isolation UX**
 
-- [ ] Sidebar from paradox to isolation
+- [x] Sidebar from paradox to isolation
 - [ ] qrcode button
 - [ ] share menu
 - [ ] footer sns
