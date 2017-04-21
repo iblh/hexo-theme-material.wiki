@@ -9,7 +9,7 @@
 - [x] Disqus Proxy mode
 - [x] Lazyload support for Disqus using [disqusLoader.js](https://github.com/osvaldasvalutis/disqusLoader.js)
 - [x] copyright 'since' function
-- [ ] Google Search Console & Webmaster Tool check using `<meta>` tag
+- [x] Google Search Console & Webmaster Tool check using `<meta>` tag
 - [ ] Add more comment system support
 - [ ] New highlight code support
 - [x] Pangu.js Import
