@@ -8,7 +8,6 @@
 - [x] Prism Plugin fix
 - [x] Disqus Proxy mode
 - [x] Lazyload support for Disqus using [disqusLoader.js](https://github.com/osvaldasvalutis/disqusLoader.js)
-- [ ] Links HTTPS mark
 - [x] copyright 'since' function
 - [ ] Google Search Console & Webmaster Tool check using `<meta>` tag
 - [ ] Add more comment system support
@@ -29,4 +28,4 @@
 
 ---
 
-- [ ] Using MDUI rebuild the theme
+- [ ] Using Neko-CSS rebuild the theme
