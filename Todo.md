@@ -2,11 +2,12 @@
 > We won't support Sass when using MDL.
 - [x] MaterialCDN Support
 - [x] Prefetch optimization
-- [ ] ServiceWorker optimization
+- [x] ServiceWorker optimization
+> We can't enable it by theme
 - [x] lazyload for post thumnail
 - [x] Prism Plugin fix
-- [ ] Disqus Proxy mode
-- [ ] Lazyload support for Disqus using [disqusLoader.js](https://github.com/osvaldasvalutis/disqusLoader.js)
+- [x] Disqus Proxy mode
+- [x] Lazyload support for Disqus using [disqusLoader.js](https://github.com/osvaldasvalutis/disqusLoader.js)
 - [ ] Links HTTPS mark
 - [x] copyright 'since' function
 - [ ] Google Search Console & Webmaster Tool check using `<meta>` tag
