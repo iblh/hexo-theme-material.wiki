@@ -28,4 +28,9 @@
 
 ---
 
+- [ ] footer text customize
+- [ ] public cdn support
+
+---
+
 - [ ] Using Neko-CSS rebuild the theme
