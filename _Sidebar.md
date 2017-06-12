@@ -5,13 +5,9 @@
 - [CSS JS minify](https://github.com/viosey/hexo-theme-material/wiki/CSS-JS-minify)
 - [Branch Name Format](https://github.com/viosey/hexo-theme-material/wiki/Branch-Name-Format)
 
----
-
 ## Todo List
 
 - [Todo List](https://github.com/viosey/hexo-theme-material/wiki/Todo)
-
----
 
 ## Dev Guide
 
