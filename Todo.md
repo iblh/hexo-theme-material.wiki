@@ -10,7 +10,6 @@
 - [x] Lazyload support for Disqus using [disqusLoader.js](https://github.com/osvaldasvalutis/disqusLoader.js)
 - [x] copyright 'since' function
 - [x] Google Search Console & Webmaster Tool check using `<meta>` tag
-- [ ] Add more comment system support
 - [ ] New highlight code support
 - [x] Pangu.js Import
 > I'm now suggest to use [hexo-filter-auto-spacing](https://github.com/hexojs/hexo-filter-auto-spacing) plugin
