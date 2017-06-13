@@ -30,10 +30,9 @@
 - [ ] footer text customize
 - [x] public cdn support
 - [ ] `gitment` comment system support
-- [ ] sprite the svg of footer-sns-icon for better performance
 - [ ] add network environment check for disqus click mode.From the idea of [here](https://github.com/tufu9441/maupassant-hexo/blob/master/layout/_partial/comments.jade)
 - [ ] workaround of issue #373
-- [ ] add page id support for 163gentie comment system
+- [x] add page id support for 163gentie comment system
 - [ ] improve the dns-prefetch
 
 ---
