@@ -27,7 +27,8 @@
 
 ---
 
-- [ ] footer text customize
+- [x] footer text customize
+- [x] footer custom_code
 - [x] public cdn support
 - [ ] `gitment` comment system support
 - [ ] add network environment check for disqus click mode.From the idea of [here](https://github.com/tufu9441/maupassant-hexo/blob/master/layout/_partial/comments.jade)
