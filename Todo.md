@@ -10,7 +10,7 @@
 - [x] Lazyload support for Disqus using [disqusLoader.js](https://github.com/osvaldasvalutis/disqusLoader.js)
 - [x] copyright 'since' function
 - [x] Google Search Console & Webmaster Tool check using `<meta>` tag
-- [ ] New highlight code support
+- [x] New highlight code support
 - [x] Pangu.js Import
 > I'm now suggest to use [hexo-filter-auto-spacing](https://github.com/hexojs/hexo-filter-auto-spacing) plugin
 - [x] Mathjax Local
@@ -34,7 +34,7 @@
 - [ ] add network environment check for disqus click mode.From the idea of [here](https://github.com/tufu9441/maupassant-hexo/blob/master/layout/_partial/comments.jade)
 - [ ] workaround of issue #373
 - [x] add page id support for 163gentie comment system
-- [ ] improve the dns-prefetch
+- [x] improve the dns-prefetch
 
 ---
 
