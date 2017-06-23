@@ -35,6 +35,7 @@
 - [ ] workaround of issue #373
 - [x] add page id support for 163gentie comment system
 - [x] improve the dns-prefetch
+- [ ] last update
 
 ---
 
