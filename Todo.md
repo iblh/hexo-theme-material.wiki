@@ -36,6 +36,7 @@
 - [x] add page id support for 163gentie comment system
 - [x] improve the dns-prefetch
 - [ ] post last updated
+- [ ] inline main icon in `style.css`for better performance
 
 ---
 
