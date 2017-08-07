@@ -31,7 +31,7 @@
 - [x] footer custom_code
 - [x] public cdn support
 - [x] `gitment` comment system support ([Example code](https://github.com/yscoder/hexo-theme-indigo/pull/219/files))
-- [ ] add network environment check for disqus click mode. From the idea of [here](https://github.com/tufu9441/maupassant-hexo/blob/master/layout/_partial/comments.jade)
+- [x] add network environment check for disqus click mode. From the idea of [here](https://github.com/tufu9441/maupassant-hexo/blob/master/layout/_partial/comments.jade)
 - [x] workaround of issue #373
 - [x] add page id support for 163gentie comment system
 - [x] improve the dns-prefetch
